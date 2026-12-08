@@ -16,3 +16,22 @@ Pada dataset sampel `data/riwayat_volume_sampah.csv` (72 baris harian dari 4 zon
 | Jalur Berkas | Keterangan |
 |---|---|
 | `data/riwayat_volume_sampah.csv` | Tabel sampel 72 baris timbulan sampah harian lintas 4 zona selama 18 hari |
+| `src/praproses_volume.py` | Validasi kolom wajib, pembersihan nilai cacat, dan ringkasan statistik per zona |
+| `src/pola_fitur_zona.py` | Penerjemah kode zona dan kode hari kegiatan menjadi fitur numerik model regresi |
+| `src/latih_regresi.py` | Pelatihan dan evaluasi pembanding `LinearRegression` dan `RandomForestRegressor` |
+| `notebooks/prediksi_timbulan_sampah.ipynb` | Notebook analisis distribusi zona, hasil metrik terukur, dan simulasi hari pasar |
+| `tests/test_volume_sampah.py` | 7 skenario pengujian unit penerjemahan kode zona, pembersihan CSV, dan regresi |
+
+## Cara Menjalankan
+
+```bash
+pip install -r requirements.txt
+python -m src.latih_regresi
+python -m unittest discover -s tests -v
+```
+
+Untuk meninjau langkah eksperimen interaktif, buka `notebooks/prediksi_timbulan_sampah.ipynb` menggunakan Jupyter.
+
+## Lisensi
+
+Proyek ini dirilis dengan lisensi MIT. Lihat berkas `LICENSE` untuk rincian hak cipta `Copyright (c) 2026 Fauzan Aidil Luthfi`.
