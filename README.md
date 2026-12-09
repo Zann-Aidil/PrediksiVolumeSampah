@@ -34,4 +34,4 @@ Untuk meninjau langkah eksperimen interaktif, buka `notebooks/prediksi_timbulan_
 
 ## Lisensi
 
-Proyek ini dirilis dengan lisensi MIT. Lihat berkas `LICENSE` untuk rincian hak cipta `Copyright (c) 2026 Fauzan Aidil Luthfi`.
+Proyek ini menggunakan [Apache License 2.0](LICENSE).
