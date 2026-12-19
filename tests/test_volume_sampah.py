@@ -103,6 +103,11 @@ class TestVolumeSampah(unittest.TestCase):
         self.assertEqual(df_hasil.index.tolist(), [15])
         self.assertEqual(int(df_hasil.loc[15, "is_akhir_pekan"]), 1)
 
+    def test_penerjemahan_hari_libur_nasional(self) -> None:
+        libur = terjemahkan_kode_zona_dan_hari("ZN-PKM-04", "HK-LBR-NAS")
+        self.assertEqual(libur.is_hari_libur, 1)
+        self.assertEqual(libur.is_hari_pasar, 0)
+
 
 if __name__ == "__main__":
     unittest.main()
